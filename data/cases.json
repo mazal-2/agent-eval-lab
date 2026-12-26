@@ -1,0 +1,353 @@
+[
+  {
+    "id": "R01",
+    "message": "给 iPhone 13 Pro Max 买手机壳，透明并偏好软一点。",
+    "model": "iPhone 13 Pro Max",
+    "required": {
+      "transparency": "透明"
+    },
+    "preferred": {
+      "material": "软 TPU"
+    },
+    "gold": [
+      "CASE-01",
+      "CASE-05",
+      "CASE-09",
+      "CASE-10",
+      "CASE-13",
+      "CASE-17",
+      "CASE-21",
+      "CASE-25",
+      "CASE-29",
+      "CASE-37",
+      "CASE-41",
+      "CASE-45",
+      "CASE-49"
+    ]
+  },
+  {
+    "id": "R02",
+    "message": "给 iPhone 13 Pro Max 买手机壳，黑色，最好防摔。",
+    "model": "iPhone 13 Pro Max",
+    "required": {
+      "color": "黑色"
+    },
+    "preferred": {
+      "drop": true
+    },
+    "gold": [
+      "CASE-01",
+      "CASE-06",
+      "CASE-16",
+      "CASE-21",
+      "CASE-26",
+      "CASE-31",
+      "CASE-36",
+      "CASE-41",
+      "CASE-46"
+    ]
+  },
+  {
+    "id": "R03",
+    "message": "给 iPhone 13 Pro Max 买手机壳，绿色薄壳。",
+    "model": "iPhone 13 Pro Max",
+    "required": {
+      "color": "绿色",
+      "thin": true
+    },
+    "preferred": {},
+    "gold": [
+      "CASE-07"
+    ]
+  },
+  {
+    "id": "R04",
+    "message": "给 iPhone 13 Pro Max 买手机壳，白色带支架。",
+    "model": "iPhone 13 Pro Max",
+    "required": {
+      "color": "白色",
+      "stand": true
+    },
+    "preferred": {},
+    "gold": [
+      "CASE-03",
+      "CASE-08",
+      "CASE-13",
+      "CASE-38",
+      "CASE-43"
+    ]
+  },
+  {
+    "id": "R05",
+    "message": "给 iPhone 13 Pro Max 买手机壳，能放卡。",
+    "model": "iPhone 13 Pro Max",
+    "required": {
+      "cards": true
+    },
+    "preferred": {},
+    "gold": [
+      "CASE-01",
+      "CASE-02",
+      "CASE-03",
+      "CASE-07",
+      "CASE-09",
+      "CASE-10",
+      "CASE-17",
+      "CASE-18",
+      "CASE-19",
+      "CASE-25",
+      "CASE-26",
+      "CASE-27",
+      "CASE-34",
+      "CASE-35",
+      "CASE-41",
+      "CASE-42",
+      "CASE-43",
+      "CASE-49",
+      "CASE-50"
+    ]
+  },
+  {
+    "id": "R06",
+    "message": "给 iPhone 13 Pro Max 买手机壳，可以挂绳。",
+    "model": "iPhone 13 Pro Max",
+    "required": {
+      "lanyard": true
+    },
+    "preferred": {},
+    "gold": [
+      "CASE-01",
+      "CASE-03",
+      "CASE-04",
+      "CASE-08",
+      "CASE-12",
+      "CASE-13",
+      "CASE-17",
+      "CASE-21",
+      "CASE-26",
+      "CASE-30",
+      "CASE-31",
+      "CASE-35",
+      "CASE-39",
+      "CASE-40",
+      "CASE-48",
+      "CASE-49"
+    ]
+  },
+  {
+    "id": "R07",
+    "message": "给 iPhone 13 Pro Max 买手机壳，商家标明防水，最好有屏幕保护。",
+    "model": "iPhone 13 Pro Max",
+    "required": {
+      "waterproof": true
+    },
+    "preferred": {
+      "screen": true
+    },
+    "gold": [
+      "CASE-01",
+      "CASE-04",
+      "CASE-07",
+      "CASE-14",
+      "CASE-17",
+      "CASE-21",
+      "CASE-24",
+      "CASE-27",
+      "CASE-31",
+      "CASE-34",
+      "CASE-37",
+      "CASE-41",
+      "CASE-47"
+    ]
+  },
+  {
+    "id": "R08",
+    "message": "给 iPhone 13 Pro Max 买手机壳，硅胶且有内衬。",
+    "model": "iPhone 13 Pro Max",
+    "required": {
+      "material": "硅胶",
+      "lining": true
+    },
+    "preferred": {},
+    "gold": [
+      "CASE-02",
+      "CASE-03",
+      "CASE-14",
+      "CASE-26",
+      "CASE-38",
+      "CASE-50"
+    ]
+  },
+  {
+    "id": "R09",
+    "message": "给 iPhone 13 Pro Max 买手机壳，自带屏幕保护。",
+    "model": "iPhone 13 Pro Max",
+    "required": {
+      "screen": true
+    },
+    "preferred": {},
+    "gold": [
+      "CASE-03",
+      "CASE-04",
+      "CASE-07",
+      "CASE-10",
+      "CASE-15",
+      "CASE-18",
+      "CASE-21",
+      "CASE-26",
+      "CASE-29",
+      "CASE-32",
+      "CASE-37",
+      "CASE-40",
+      "CASE-43",
+      "CASE-48"
+    ]
+  },
+  {
+    "id": "R10",
+    "message": "给 iPhone 13 Pro Max 买手机壳，透明，最好支持无线充电。",
+    "model": "iPhone 13 Pro Max",
+    "required": {
+      "transparency": "透明"
+    },
+    "preferred": {
+      "wireless": true
+    },
+    "gold": [
+      "CASE-01",
+      "CASE-05",
+      "CASE-09",
+      "CASE-10",
+      "CASE-13",
+      "CASE-17",
+      "CASE-21",
+      "CASE-25",
+      "CASE-29",
+      "CASE-37",
+      "CASE-41",
+      "CASE-45",
+      "CASE-49"
+    ]
+  },
+  {
+    "id": "R11",
+    "message": "给 iPhone 13 Pro Max 买手机壳，黑色薄壳。",
+    "model": "iPhone 13 Pro Max",
+    "required": {
+      "color": "黑色",
+      "thin": true
+    },
+    "preferred": {},
+    "gold": [
+      "CASE-01"
+    ]
+  },
+  {
+    "id": "R12",
+    "message": "给 iPhone 13 Pro Max 买手机壳，带支架并有防摔说明。",
+    "model": "iPhone 13 Pro Max",
+    "required": {
+      "stand": true,
+      "drop": true
+    },
+    "preferred": {},
+    "gold": [
+      "CASE-01"
+    ]
+  },
+  {
+    "id": "R13",
+    "message": "给 iPhone 13 Pro Max 买手机壳，能放卡，优先绿色。",
+    "model": "iPhone 13 Pro Max",
+    "required": {
+      "cards": true
+    },
+    "preferred": {
+      "color": "绿色"
+    },
+    "gold": [
+      "CASE-01",
+      "CASE-02",
+      "CASE-03",
+      "CASE-07",
+      "CASE-09",
+      "CASE-10",
+      "CASE-17",
+      "CASE-18",
+      "CASE-19",
+      "CASE-25",
+      "CASE-26",
+      "CASE-27",
+      "CASE-34",
+      "CASE-35",
+      "CASE-41",
+      "CASE-42",
+      "CASE-43",
+      "CASE-49",
+      "CASE-50"
+    ]
+  },
+  {
+    "id": "R14",
+    "message": "给 iPhone 13 Pro Max 买手机壳，透明，最好商家提到防黄变。",
+    "model": "iPhone 13 Pro Max",
+    "required": {
+      "transparency": "透明"
+    },
+    "preferred": {
+      "anti_yellow": true
+    },
+    "gold": [
+      "CASE-01",
+      "CASE-05",
+      "CASE-09",
+      "CASE-10",
+      "CASE-13",
+      "CASE-17",
+      "CASE-21",
+      "CASE-25",
+      "CASE-29",
+      "CASE-37",
+      "CASE-41",
+      "CASE-45",
+      "CASE-49"
+    ]
+  },
+  {
+    "id": "R15",
+    "message": "给 iPhone 13 Pro Max 买手机壳，看剧想买带支架的壳，优先黑色。",
+    "model": "iPhone 13 Pro Max",
+    "required": {
+      "stand": true
+    },
+    "preferred": {
+      "color": "黑色"
+    },
+    "gold": [
+      "CASE-01",
+      "CASE-02",
+      "CASE-03",
+      "CASE-07",
+      "CASE-08",
+      "CASE-09",
+      "CASE-13",
+      "CASE-14",
+      "CASE-15",
+      "CASE-19",
+      "CASE-20",
+      "CASE-21",
+      "CASE-25",
+      "CASE-26",
+      "CASE-27",
+      "CASE-31",
+      "CASE-32",
+      "CASE-37",
+      "CASE-38",
+      "CASE-39",
+      "CASE-43",
+      "CASE-45",
+      "CASE-49",
+      "CASE-50"
+    ]
+  }
+]

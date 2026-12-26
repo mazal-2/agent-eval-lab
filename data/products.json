@@ -1,0 +1,2002 @@
+[
+  {
+    "sku": "CASE-01",
+    "title": "iPhone 13 Pro Max 手机壳 · 黑色 · 样品 1 · 带支架",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "黑色",
+      "material": "软 TPU",
+      "transparency": "透明",
+      "thin": true,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "黑色",
+      "material": "软 TPU",
+      "transparency": "透明",
+      "stand": true,
+      "thin": true,
+      "cards": true,
+      "lanyard": true,
+      "waterproof": true,
+      "screen": false,
+      "lining": false,
+      "wireless": false,
+      "drop": true,
+      "anti_yellow": true
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：有",
+      "卡槽：有",
+      "挂绳兼容：有",
+      "商家标明防水：有",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：有",
+      "商家防黄变说明：有"
+    ]
+  },
+  {
+    "sku": "CASE-02",
+    "title": "iPhone 13 Pro Max 手机壳 · 绿色 · 样品 2 · 带支架",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "绿色",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "绿色",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "stand": true,
+      "thin": false,
+      "cards": true,
+      "lanyard": false,
+      "waterproof": false,
+      "screen": false,
+      "lining": true,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：无",
+      "卡槽：有",
+      "挂绳兼容：无",
+      "商家标明防水：无",
+      "内置屏幕保护：无",
+      "内衬：有",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-03",
+    "title": "iPhone 13 Pro Max 手机壳 · 白色 · 样品 3 · 带支架",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "白色",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "白色",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "stand": true,
+      "thin": false,
+      "cards": true,
+      "lanyard": true,
+      "waterproof": false,
+      "screen": true,
+      "lining": true,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：无",
+      "卡槽：有",
+      "挂绳兼容：有",
+      "商家标明防水：无",
+      "内置屏幕保护：有",
+      "内衬：有",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-04",
+    "title": "iPhone 13 Pro Max 手机壳 · 蓝色 · 样品 4",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "蓝色",
+      "material": "软 TPU",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": false
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "蓝色",
+      "material": "软 TPU",
+      "transparency": "不透明",
+      "stand": false,
+      "thin": false,
+      "cards": false,
+      "lanyard": true,
+      "waterproof": true,
+      "screen": true,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：无",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：有",
+      "商家标明防水：有",
+      "内置屏幕保护：有",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-05",
+    "title": "iPhone 13 Pro Max 手机壳 · 透明底印花 · 样品 5",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "透明底印花",
+      "material": "硅胶",
+      "transparency": "透明",
+      "thin": false,
+      "stand": false
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "透明底印花",
+      "material": "硅胶",
+      "transparency": "透明",
+      "stand": false,
+      "thin": false,
+      "cards": false,
+      "lanyard": false,
+      "waterproof": false,
+      "screen": false,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：无",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：无",
+      "商家标明防水：无",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-06",
+    "title": "iPhone 13 Pro Max 手机壳 · 黑色 · 样品 6",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "黑色",
+      "material": "PC",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": false
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "黑色",
+      "material": "PC",
+      "transparency": "不透明",
+      "stand": false,
+      "thin": false,
+      "cards": false,
+      "lanyard": false,
+      "waterproof": false,
+      "screen": false,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：无",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：无",
+      "商家标明防水：无",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-07",
+    "title": "iPhone 13 Pro Max 手机壳 · 绿色 · 样品 7 · 带支架",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "绿色",
+      "material": "软 TPU",
+      "transparency": "不透明",
+      "thin": true,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "绿色",
+      "material": "软 TPU",
+      "transparency": "不透明",
+      "stand": true,
+      "thin": true,
+      "cards": true,
+      "lanyard": false,
+      "waterproof": true,
+      "screen": true,
+      "lining": true,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：有",
+      "卡槽：有",
+      "挂绳兼容：无",
+      "商家标明防水：有",
+      "内置屏幕保护：有",
+      "内衬：有",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-08",
+    "title": "iPhone 13 Pro Max 手机壳 · 白色 · 样品 8 · 带支架",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "白色",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "白色",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "stand": true,
+      "thin": false,
+      "cards": false,
+      "lanyard": true,
+      "waterproof": false,
+      "screen": false,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：有",
+      "商家标明防水：无",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-09",
+    "title": "iPhone 13 Pro Max 手机壳 · 蓝色 · 样品 9 · 带支架",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "蓝色",
+      "material": "PC",
+      "transparency": "透明",
+      "thin": false,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "蓝色",
+      "material": "PC",
+      "transparency": "透明",
+      "stand": true,
+      "thin": false,
+      "cards": true,
+      "lanyard": false,
+      "waterproof": false,
+      "screen": false,
+      "lining": true,
+      "wireless": true,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：无",
+      "卡槽：有",
+      "挂绳兼容：无",
+      "商家标明防水：无",
+      "内置屏幕保护：无",
+      "内衬：有",
+      "无线充电：有",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-10",
+    "title": "iPhone 13 Pro Max 手机壳 · 透明底印花 · 样品 10",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "透明底印花",
+      "material": "软 TPU",
+      "transparency": "透明",
+      "thin": false,
+      "stand": false
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "透明底印花",
+      "material": "软 TPU",
+      "transparency": "透明",
+      "stand": false,
+      "thin": false,
+      "cards": true,
+      "lanyard": false,
+      "waterproof": false,
+      "screen": true,
+      "lining": false,
+      "wireless": true,
+      "drop": false,
+      "anti_yellow": true
+    },
+    "evidence": [
+      "支架：无",
+      "薄款：无",
+      "卡槽：有",
+      "挂绳兼容：无",
+      "商家标明防水：无",
+      "内置屏幕保护：有",
+      "内衬：无",
+      "无线充电：有",
+      "商家防摔说明：无",
+      "商家防黄变说明：有"
+    ]
+  },
+  {
+    "sku": "CASE-11",
+    "title": "iPhone 13 手机壳 · 黑色 · 样品 11",
+    "summary": {
+      "model": "iPhone 13",
+      "color": "黑色",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": false
+    },
+    "facts": {
+      "model": "iPhone 13",
+      "color": "黑色",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "stand": false,
+      "thin": false,
+      "cards": true,
+      "lanyard": false,
+      "waterproof": true,
+      "screen": false,
+      "lining": false,
+      "wireless": true,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：无",
+      "薄款：无",
+      "卡槽：有",
+      "挂绳兼容：无",
+      "商家标明防水：有",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：有",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-12",
+    "title": "iPhone 13 Pro Max 手机壳 · 绿色 · 样品 12",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "绿色",
+      "material": "PC",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": false
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "绿色",
+      "material": "PC",
+      "transparency": "不透明",
+      "stand": false,
+      "thin": false,
+      "cards": false,
+      "lanyard": true,
+      "waterproof": false,
+      "screen": false,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": true
+    },
+    "evidence": [
+      "支架：无",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：有",
+      "商家标明防水：无",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：有"
+    ]
+  },
+  {
+    "sku": "CASE-13",
+    "title": "iPhone 13 Pro Max 手机壳 · 白色 · 样品 13 · 带支架",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "白色",
+      "material": "软 TPU",
+      "transparency": "透明",
+      "thin": false,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "白色",
+      "material": "软 TPU",
+      "transparency": "透明",
+      "stand": true,
+      "thin": false,
+      "cards": false,
+      "lanyard": true,
+      "waterproof": false,
+      "screen": false,
+      "lining": false,
+      "wireless": true,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：有",
+      "商家标明防水：无",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：有",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-14",
+    "title": "iPhone 13 Pro Max 手机壳 · 蓝色 · 样品 14 · 带支架",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "蓝色",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "蓝色",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "stand": true,
+      "thin": false,
+      "cards": false,
+      "lanyard": false,
+      "waterproof": true,
+      "screen": false,
+      "lining": true,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": true
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：无",
+      "商家标明防水：有",
+      "内置屏幕保护：无",
+      "内衬：有",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：有"
+    ]
+  },
+  {
+    "sku": "CASE-15",
+    "title": "iPhone 13 Pro Max 手机壳 · 透明底印花 · 样品 15 · 带支架",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "透明底印花",
+      "material": "PC",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "透明底印花",
+      "material": "PC",
+      "transparency": "不透明",
+      "stand": true,
+      "thin": false,
+      "cards": false,
+      "lanyard": false,
+      "waterproof": false,
+      "screen": true,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：无",
+      "商家标明防水：无",
+      "内置屏幕保护：有",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-16",
+    "title": "iPhone 13 Pro Max 手机壳 · 黑色 · 样品 16",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "黑色",
+      "material": "软 TPU",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": false
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "黑色",
+      "material": "软 TPU",
+      "transparency": "不透明",
+      "stand": false,
+      "thin": false,
+      "cards": false,
+      "lanyard": false,
+      "waterproof": false,
+      "screen": false,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": true
+    },
+    "evidence": [
+      "支架：无",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：无",
+      "商家标明防水：无",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：有"
+    ]
+  },
+  {
+    "sku": "CASE-17",
+    "title": "iPhone 13 Pro Max 手机壳 · 绿色 · 样品 17",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "绿色",
+      "material": "硅胶",
+      "transparency": "透明",
+      "thin": false,
+      "stand": false
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "绿色",
+      "material": "硅胶",
+      "transparency": "透明",
+      "stand": false,
+      "thin": false,
+      "cards": true,
+      "lanyard": true,
+      "waterproof": true,
+      "screen": false,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：无",
+      "薄款：无",
+      "卡槽：有",
+      "挂绳兼容：有",
+      "商家标明防水：有",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-18",
+    "title": "iPhone 13 Pro Max 手机壳 · 白色 · 样品 18",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "白色",
+      "material": "PC",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": false
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "白色",
+      "material": "PC",
+      "transparency": "不透明",
+      "stand": false,
+      "thin": false,
+      "cards": true,
+      "lanyard": false,
+      "waterproof": false,
+      "screen": true,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：无",
+      "薄款：无",
+      "卡槽：有",
+      "挂绳兼容：无",
+      "商家标明防水：无",
+      "内置屏幕保护：有",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-19",
+    "title": "iPhone 13 Pro Max 手机壳 · 蓝色 · 样品 19 · 带支架",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "蓝色",
+      "material": "软 TPU",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "蓝色",
+      "material": "软 TPU",
+      "transparency": "不透明",
+      "stand": true,
+      "thin": false,
+      "cards": true,
+      "lanyard": false,
+      "waterproof": false,
+      "screen": false,
+      "lining": true,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：无",
+      "卡槽：有",
+      "挂绳兼容：无",
+      "商家标明防水：无",
+      "内置屏幕保护：无",
+      "内衬：有",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-20",
+    "title": "iPhone 13 Pro Max 手机壳 · 透明底印花 · 样品 20 · 带支架",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "透明底印花",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "透明底印花",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "stand": true,
+      "thin": false,
+      "cards": false,
+      "lanyard": false,
+      "waterproof": false,
+      "screen": false,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：无",
+      "商家标明防水：无",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-21",
+    "title": "iPhone 13 Pro Max 手机壳 · 黑色 · 样品 21 · 带支架",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "黑色",
+      "material": "PC",
+      "transparency": "透明",
+      "thin": false,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "黑色",
+      "material": "PC",
+      "transparency": "透明",
+      "stand": true,
+      "thin": false,
+      "cards": false,
+      "lanyard": true,
+      "waterproof": true,
+      "screen": true,
+      "lining": true,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：有",
+      "商家标明防水：有",
+      "内置屏幕保护：有",
+      "内衬：有",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-22",
+    "title": "iPhone 13 手机壳 · 绿色 · 样品 22",
+    "summary": {
+      "model": "iPhone 13",
+      "color": "绿色",
+      "material": "软 TPU",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": false
+    },
+    "facts": {
+      "model": "iPhone 13",
+      "color": "绿色",
+      "material": "软 TPU",
+      "transparency": "不透明",
+      "stand": false,
+      "thin": false,
+      "cards": false,
+      "lanyard": true,
+      "waterproof": false,
+      "screen": false,
+      "lining": false,
+      "wireless": true,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：无",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：有",
+      "商家标明防水：无",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：有",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-23",
+    "title": "iPhone 13 Pro Max 手机壳 · 白色 · 样品 23",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "白色",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": false
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "白色",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "stand": false,
+      "thin": false,
+      "cards": false,
+      "lanyard": false,
+      "waterproof": false,
+      "screen": false,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：无",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：无",
+      "商家标明防水：无",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-24",
+    "title": "iPhone 13 Pro Max 手机壳 · 蓝色 · 样品 24",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "蓝色",
+      "material": "PC",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": false
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "蓝色",
+      "material": "PC",
+      "transparency": "不透明",
+      "stand": false,
+      "thin": false,
+      "cards": false,
+      "lanyard": false,
+      "waterproof": true,
+      "screen": false,
+      "lining": false,
+      "wireless": true,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：无",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：无",
+      "商家标明防水：有",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：有",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-25",
+    "title": "iPhone 13 Pro Max 手机壳 · 透明底印花 · 样品 25 · 带支架",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "透明底印花",
+      "material": "软 TPU",
+      "transparency": "透明",
+      "thin": false,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "透明底印花",
+      "material": "软 TPU",
+      "transparency": "透明",
+      "stand": true,
+      "thin": false,
+      "cards": true,
+      "lanyard": false,
+      "waterproof": false,
+      "screen": false,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：无",
+      "卡槽：有",
+      "挂绳兼容：无",
+      "商家标明防水：无",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-26",
+    "title": "iPhone 13 Pro Max 手机壳 · 黑色 · 样品 26 · 带支架",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "黑色",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "黑色",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "stand": true,
+      "thin": false,
+      "cards": true,
+      "lanyard": true,
+      "waterproof": false,
+      "screen": true,
+      "lining": true,
+      "wireless": true,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：无",
+      "卡槽：有",
+      "挂绳兼容：有",
+      "商家标明防水：无",
+      "内置屏幕保护：有",
+      "内衬：有",
+      "无线充电：有",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-27",
+    "title": "iPhone 13 Pro Max 手机壳 · 绿色 · 样品 27 · 带支架",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "绿色",
+      "material": "PC",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "绿色",
+      "material": "PC",
+      "transparency": "不透明",
+      "stand": true,
+      "thin": false,
+      "cards": true,
+      "lanyard": false,
+      "waterproof": true,
+      "screen": false,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": true
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：无",
+      "卡槽：有",
+      "挂绳兼容：无",
+      "商家标明防水：有",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：有"
+    ]
+  },
+  {
+    "sku": "CASE-28",
+    "title": "iPhone 13 Pro Max 手机壳 · 白色 · 样品 28",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "白色",
+      "material": "软 TPU",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": false
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "白色",
+      "material": "软 TPU",
+      "transparency": "不透明",
+      "stand": false,
+      "thin": false,
+      "cards": false,
+      "lanyard": false,
+      "waterproof": false,
+      "screen": false,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：无",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：无",
+      "商家标明防水：无",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-29",
+    "title": "iPhone 13 Pro Max 手机壳 · 蓝色 · 样品 29",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "蓝色",
+      "material": "硅胶",
+      "transparency": "透明",
+      "thin": false,
+      "stand": false
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "蓝色",
+      "material": "硅胶",
+      "transparency": "透明",
+      "stand": false,
+      "thin": false,
+      "cards": false,
+      "lanyard": false,
+      "waterproof": false,
+      "screen": true,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": true
+    },
+    "evidence": [
+      "支架：无",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：无",
+      "商家标明防水：无",
+      "内置屏幕保护：有",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：有"
+    ]
+  },
+  {
+    "sku": "CASE-30",
+    "title": "iPhone 13 Pro Max 手机壳 · 透明底印花 · 样品 30",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "透明底印花",
+      "material": "PC",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": false
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "透明底印花",
+      "material": "PC",
+      "transparency": "不透明",
+      "stand": false,
+      "thin": false,
+      "cards": false,
+      "lanyard": true,
+      "waterproof": false,
+      "screen": false,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：无",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：有",
+      "商家标明防水：无",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-31",
+    "title": "iPhone 13 Pro Max 手机壳 · 黑色 · 样品 31 · 带支架",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "黑色",
+      "material": "软 TPU",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "黑色",
+      "material": "软 TPU",
+      "transparency": "不透明",
+      "stand": true,
+      "thin": false,
+      "cards": false,
+      "lanyard": true,
+      "waterproof": true,
+      "screen": false,
+      "lining": true,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": true
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：有",
+      "商家标明防水：有",
+      "内置屏幕保护：无",
+      "内衬：有",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：有"
+    ]
+  },
+  {
+    "sku": "CASE-32",
+    "title": "iPhone 13 Pro Max 手机壳 · 绿色 · 样品 32 · 带支架",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "绿色",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "绿色",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "stand": true,
+      "thin": false,
+      "cards": false,
+      "lanyard": false,
+      "waterproof": false,
+      "screen": true,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：无",
+      "商家标明防水：无",
+      "内置屏幕保护：有",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-33",
+    "title": "iPhone 13 手机壳 · 白色 · 样品 33 · 带支架",
+    "summary": {
+      "model": "iPhone 13",
+      "color": "白色",
+      "material": "PC",
+      "transparency": "透明",
+      "thin": false,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13",
+      "color": "白色",
+      "material": "PC",
+      "transparency": "透明",
+      "stand": true,
+      "thin": false,
+      "cards": true,
+      "lanyard": false,
+      "waterproof": false,
+      "screen": false,
+      "lining": true,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：无",
+      "卡槽：有",
+      "挂绳兼容：无",
+      "商家标明防水：无",
+      "内置屏幕保护：无",
+      "内衬：有",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-34",
+    "title": "iPhone 13 Pro Max 手机壳 · 蓝色 · 样品 34",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "蓝色",
+      "material": "软 TPU",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": false
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "蓝色",
+      "material": "软 TPU",
+      "transparency": "不透明",
+      "stand": false,
+      "thin": false,
+      "cards": true,
+      "lanyard": false,
+      "waterproof": true,
+      "screen": false,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：无",
+      "薄款：无",
+      "卡槽：有",
+      "挂绳兼容：无",
+      "商家标明防水：有",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-35",
+    "title": "iPhone 13 Pro Max 手机壳 · 透明底印花 · 样品 35",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "透明底印花",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": false
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "透明底印花",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "stand": false,
+      "thin": false,
+      "cards": true,
+      "lanyard": true,
+      "waterproof": false,
+      "screen": false,
+      "lining": false,
+      "wireless": true,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：无",
+      "薄款：无",
+      "卡槽：有",
+      "挂绳兼容：有",
+      "商家标明防水：无",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：有",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-36",
+    "title": "iPhone 13 Pro Max 手机壳 · 黑色 · 样品 36",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "黑色",
+      "material": "PC",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": false
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "黑色",
+      "material": "PC",
+      "transparency": "不透明",
+      "stand": false,
+      "thin": false,
+      "cards": false,
+      "lanyard": false,
+      "waterproof": false,
+      "screen": false,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：无",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：无",
+      "商家标明防水：无",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-37",
+    "title": "iPhone 13 Pro Max 手机壳 · 绿色 · 样品 37 · 带支架",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "绿色",
+      "material": "软 TPU",
+      "transparency": "透明",
+      "thin": false,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "绿色",
+      "material": "软 TPU",
+      "transparency": "透明",
+      "stand": true,
+      "thin": false,
+      "cards": false,
+      "lanyard": false,
+      "waterproof": true,
+      "screen": true,
+      "lining": false,
+      "wireless": true,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：无",
+      "商家标明防水：有",
+      "内置屏幕保护：有",
+      "内衬：无",
+      "无线充电：有",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-38",
+    "title": "iPhone 13 Pro Max 手机壳 · 白色 · 样品 38 · 带支架",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "白色",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "白色",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "stand": true,
+      "thin": false,
+      "cards": false,
+      "lanyard": false,
+      "waterproof": false,
+      "screen": false,
+      "lining": true,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：无",
+      "商家标明防水：无",
+      "内置屏幕保护：无",
+      "内衬：有",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-39",
+    "title": "iPhone 13 Pro Max 手机壳 · 蓝色 · 样品 39 · 带支架",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "蓝色",
+      "material": "PC",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "蓝色",
+      "material": "PC",
+      "transparency": "不透明",
+      "stand": true,
+      "thin": false,
+      "cards": false,
+      "lanyard": true,
+      "waterproof": false,
+      "screen": false,
+      "lining": false,
+      "wireless": true,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：有",
+      "商家标明防水：无",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：有",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-40",
+    "title": "iPhone 13 Pro Max 手机壳 · 透明底印花 · 样品 40",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "透明底印花",
+      "material": "软 TPU",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": false
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "透明底印花",
+      "material": "软 TPU",
+      "transparency": "不透明",
+      "stand": false,
+      "thin": false,
+      "cards": false,
+      "lanyard": true,
+      "waterproof": false,
+      "screen": true,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：无",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：有",
+      "商家标明防水：无",
+      "内置屏幕保护：有",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-41",
+    "title": "iPhone 13 Pro Max 手机壳 · 黑色 · 样品 41",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "黑色",
+      "material": "硅胶",
+      "transparency": "透明",
+      "thin": false,
+      "stand": false
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "黑色",
+      "material": "硅胶",
+      "transparency": "透明",
+      "stand": false,
+      "thin": false,
+      "cards": true,
+      "lanyard": false,
+      "waterproof": true,
+      "screen": false,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：无",
+      "薄款：无",
+      "卡槽：有",
+      "挂绳兼容：无",
+      "商家标明防水：有",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-42",
+    "title": "iPhone 13 Pro Max 手机壳 · 绿色 · 样品 42",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "绿色",
+      "material": "PC",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": false
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "绿色",
+      "material": "PC",
+      "transparency": "不透明",
+      "stand": false,
+      "thin": false,
+      "cards": true,
+      "lanyard": false,
+      "waterproof": false,
+      "screen": false,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": true
+    },
+    "evidence": [
+      "支架：无",
+      "薄款：无",
+      "卡槽：有",
+      "挂绳兼容：无",
+      "商家标明防水：无",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：有"
+    ]
+  },
+  {
+    "sku": "CASE-43",
+    "title": "iPhone 13 Pro Max 手机壳 · 白色 · 样品 43 · 带支架",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "白色",
+      "material": "软 TPU",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "白色",
+      "material": "软 TPU",
+      "transparency": "不透明",
+      "stand": true,
+      "thin": false,
+      "cards": true,
+      "lanyard": false,
+      "waterproof": false,
+      "screen": true,
+      "lining": true,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：无",
+      "卡槽：有",
+      "挂绳兼容：无",
+      "商家标明防水：无",
+      "内置屏幕保护：有",
+      "内衬：有",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-44",
+    "title": "iPhone 13 手机壳 · 蓝色 · 样品 44 · 带支架",
+    "summary": {
+      "model": "iPhone 13",
+      "color": "蓝色",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13",
+      "color": "蓝色",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "stand": true,
+      "thin": false,
+      "cards": false,
+      "lanyard": true,
+      "waterproof": true,
+      "screen": false,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": true
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：有",
+      "商家标明防水：有",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：有"
+    ]
+  },
+  {
+    "sku": "CASE-45",
+    "title": "iPhone 13 Pro Max 手机壳 · 透明底印花 · 样品 45 · 带支架",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "透明底印花",
+      "material": "PC",
+      "transparency": "透明",
+      "thin": false,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "透明底印花",
+      "material": "PC",
+      "transparency": "透明",
+      "stand": true,
+      "thin": false,
+      "cards": false,
+      "lanyard": false,
+      "waterproof": false,
+      "screen": false,
+      "lining": true,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：无",
+      "商家标明防水：无",
+      "内置屏幕保护：无",
+      "内衬：有",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-46",
+    "title": "iPhone 13 Pro Max 手机壳 · 黑色 · 样品 46",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "黑色",
+      "material": "软 TPU",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": false
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "黑色",
+      "material": "软 TPU",
+      "transparency": "不透明",
+      "stand": false,
+      "thin": false,
+      "cards": false,
+      "lanyard": false,
+      "waterproof": false,
+      "screen": false,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": true
+    },
+    "evidence": [
+      "支架：无",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：无",
+      "商家标明防水：无",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：有"
+    ]
+  },
+  {
+    "sku": "CASE-47",
+    "title": "iPhone 13 Pro Max 手机壳 · 绿色 · 样品 47",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "绿色",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": false
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "绿色",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "stand": false,
+      "thin": false,
+      "cards": false,
+      "lanyard": false,
+      "waterproof": true,
+      "screen": false,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：无",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：无",
+      "商家标明防水：有",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-48",
+    "title": "iPhone 13 Pro Max 手机壳 · 白色 · 样品 48",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "白色",
+      "material": "PC",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": null
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "白色",
+      "material": "PC",
+      "transparency": "不透明",
+      "stand": null,
+      "thin": false,
+      "cards": false,
+      "lanyard": true,
+      "waterproof": false,
+      "screen": true,
+      "lining": false,
+      "wireless": true,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：未记录",
+      "薄款：无",
+      "卡槽：无",
+      "挂绳兼容：有",
+      "商家标明防水：无",
+      "内置屏幕保护：有",
+      "内衬：无",
+      "无线充电：有",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-49",
+    "title": "iPhone 13 Pro Max 手机壳 · 蓝色 · 样品 49 · 带支架",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "蓝色",
+      "material": "软 TPU",
+      "transparency": "透明",
+      "thin": false,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "蓝色",
+      "material": "软 TPU",
+      "transparency": "透明",
+      "stand": true,
+      "thin": false,
+      "cards": true,
+      "lanyard": true,
+      "waterproof": false,
+      "screen": false,
+      "lining": false,
+      "wireless": false,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：无",
+      "卡槽：有",
+      "挂绳兼容：有",
+      "商家标明防水：无",
+      "内置屏幕保护：无",
+      "内衬：无",
+      "无线充电：无",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  },
+  {
+    "sku": "CASE-50",
+    "title": "iPhone 13 Pro Max 手机壳 · 透明底印花 · 样品 50 · 带支架",
+    "summary": {
+      "model": "iPhone 13 Pro Max",
+      "color": "透明底印花",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "thin": false,
+      "stand": true
+    },
+    "facts": {
+      "model": "iPhone 13 Pro Max",
+      "color": "透明底印花",
+      "material": "硅胶",
+      "transparency": "不透明",
+      "stand": true,
+      "thin": false,
+      "cards": true,
+      "lanyard": false,
+      "waterproof": false,
+      "screen": false,
+      "lining": true,
+      "wireless": true,
+      "drop": false,
+      "anti_yellow": false
+    },
+    "evidence": [
+      "支架：有",
+      "薄款：无",
+      "卡槽：有",
+      "挂绳兼容：无",
+      "商家标明防水：无",
+      "内置屏幕保护：无",
+      "内衬：有",
+      "无线充电：有",
+      "商家防摔说明：无",
+      "商家防黄变说明：无"
+    ]
+  }
+]
