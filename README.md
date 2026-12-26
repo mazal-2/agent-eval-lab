@@ -47,4 +47,8 @@ python lab.py live --judge
 - [50 款模拟商品](data/products.json)、[15 题和合格集合](data/cases.json)、[五项 Core](data/rubric.json)
 - [CARTBench](https://github.com/Da1yuqin/CARTBench) 是逐题 rubric 的参考来源，当前项目使用自己的题目与评分实现。
 
-公开包使用虚构商品和独立实现的教学 Agent，复用博客里的流程设计。博客的真实历史商品结果与本仓库的教学回放分别记录。
+## 博客的真实商品数据
+
+博客实验中的手机壳来自 [McAuley Lab · Amazon Reviews 2023](https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023) 的历史商品元数据，实验按 ASIN 构建了固定商品快照。
+
+本仓库的 `data/products.json` 是可以随仓库克隆的模拟快照，用于练习同一套评测流程。原始数据可通过上面的 Hugging Face 页面获取。当前 runner 使用随仓库提供的模拟数据和对应标注，真实商品快照的导入与标注流程另需准备。
